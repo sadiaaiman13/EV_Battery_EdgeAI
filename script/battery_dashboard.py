@@ -5,7 +5,7 @@ import onnxruntime as ort
 import matplotlib.pyplot as plt
 
 # Load ONNX model
-ort_session = ort.InferenceSession(r"C:\Users\mdasa\OneDrive\ドキュメント\EV_Battery_EdgeAI\models\rf_battery.onnx")
+ort_session = ort.InferenceSession(r"C:\Users\x\OneDrive\ドキュメント\EV_Battery_EdgeAI\models\rf_battery.onnx")
 
 st.title("EV Battery SoH Dashboard")
 st.write("Simulated real-time battery State of Health (SoH) prediction using Edge AI.")
