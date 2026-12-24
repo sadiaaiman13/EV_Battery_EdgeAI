@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Load ONNX model
-ort_session = ort.InferenceSession(r"C:\Users\mdasa\OneDrive\ドキュメント\EV_Battery_EdgeAI\models\rf_battery.onnx")
+ort_session = ort.InferenceSession(r"C:\Users\x\OneDrive\ドキュメント\EV_Battery_EdgeAI\models\rf_battery.onnx")
 
 # Simulate battery cycles 51–60
 cycles = np.array([[i, 3.94 - 0.001*(i-51), 1.0, 25] for i in range(51, 61)], dtype=np.float32)
